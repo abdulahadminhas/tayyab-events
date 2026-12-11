@@ -1,0 +1,1138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0F2A24">
+<meta name="description" content="Tayyab Event Decor creates memorable weddings, birthdays, corporate gatherings and private celebrations in Islamabad, Pakistan.">
+<meta name="keywords" content="Event Planner Islamabad, Wedding Planner Islamabad, Birthday Planner Islamabad, Event Decoration Islamabad">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%2748%27 fill=%27%230F2A24%27 stroke=%27%23D9B56C%27 stroke-width=%274%27/%3E%3Cpath d=%27M26 30h48M50 30v44%27 fill=%27none%27 stroke=%27%23D9B56C%27 stroke-width=%279%27 stroke-linecap=%27round%27/%3E%3Cpath d=%27M30 80q20-12 40 0%27 fill=%27none%27 stroke=%27%23FBF8F1%27 stroke-width=%274%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+<title>Tayyab Event Decor | Event Decor &amp; Planning Pakistan</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --black:#0F2A24;
+  --gold:#D9B56C;
+  --gold-dark:#8A6420;
+  --pink:#7A2E45;
+  --ivory:#FBF8F1;
+  --beige:#EFE6D3;
+  --white:#FFFFFF;
+  --muted:#5F6B66;
+  --serif:'Playfair Display',Georgia,serif;
+  --sans:'DM Sans',Arial,sans-serif;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:var(--sans);background:var(--ivory);color:#24211e;line-height:1.7}
+a{text-decoration:none;color:inherit}
+img{display:block;width:100%;object-fit:cover}
+button,input,select,textarea{font:inherit}
+.container{width:min(1180px,calc(100% - 48px));margin:auto}
+
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15}
+h2{font-size:clamp(2.2rem,4vw,3.6rem);margin:15px 0 20px}
+p{margin-bottom:15px}
+.eyebrow{
+  color:var(--gold-dark);
+  font-size:.72rem;
+  font-weight:700;
+  letter-spacing:3px;
+  text-transform:uppercase;
+}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  min-height:52px;
+  padding:0 25px;
+  background:var(--gold);
+  border:1px solid var(--gold);
+  color:var(--black);
+  font-size:.75rem;
+  font-weight:700;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  transition:.3s;
+  cursor:pointer;
+}
+.btn:hover{background:transparent;color:var(--gold-dark);transform:translateY(-3px)}
+.btn-dark{background:var(--black);color:white;border-color:var(--black)}
+.btn-outline{background:transparent;color:white;border-color:white}
+.btn-outline:hover{background:white;color:var(--black)}
+.text-link{color:var(--gold);font-size:.72rem;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+
+/* TOP BAR */
+.topbar{background:var(--black);color:white;font-size:.72rem;padding:9px 0}
+.topbar-inner{display:flex;justify-content:space-between;gap:15px}
+.topbar a:hover{color:var(--gold)}
+
+/* NAVIGATION */
+header{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:rgba(248,245,239,.97);
+  border-bottom:1px solid rgba(0,0,0,.08);
+}
+.nav-wrap{min-height:82px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{
+  width:45px;height:45px;
+  display:grid;place-items:center;
+  border:1px solid var(--gold-dark);
+  color:var(--gold-dark);
+  font-family:var(--serif);
+  font-size:22px;font-style:italic;
+}
+.brand-name strong{display:block;font-family:var(--serif);font-size:22px;line-height:1.2}
+.brand-name small{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}
+.nav-links{display:flex;align-items:center;gap:30px}
+.nav-links a:not(.btn){font-size:13px;font-weight:600;position:relative}
+.nav-links a:not(.btn):after{
+  content:"";position:absolute;bottom:-8px;left:0;width:100%;
+  height:1px;background:var(--gold-dark);transform:scaleX(0);transition:.3s;
+}
+.nav-links a:hover:after,.nav-links a.active:after{transform:scaleX(1)}
+.nav-links .btn{min-height:43px;padding:0 18px;font-size:11px}
+.menu-toggle{display:none;background:none;border:1px solid #ddd;padding:10px;cursor:pointer}
+.menu-toggle span{display:block;width:22px;height:2px;background:#171717;margin:5px}
+
+/* HERO */
+.hero{
+  min-height:720px;
+  position:relative;
+  display:flex;
+  align-items:center;
+  color:white;
+  background:#0F2A24;
+}
+.hero:after{content:"";position:absolute;inset:18px;border:1px solid rgba(255,255,255,.25);pointer-events:none}
+.hero-content{position:relative;z-index:1;max-width:750px;padding:100px 0}
+.hero .eyebrow{color:var(--gold)}
+.hero h1{font-size:clamp(3.5rem,7vw,6.5rem);margin:25px 0}
+.hero h1 em{color:var(--gold);font-weight:400}
+.hero p{max-width:560px;color:rgba(255,255,255,.83);font-size:17px;margin-bottom:30px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+
+/* SECTION COMMON */
+.section-intro{text-align:center;max-width:680px;margin:0 auto 50px}
+.section-intro p{color:var(--muted)}
+.section-intro .eyebrow{display:block}
+
+/* ABOUT */
+.intro{padding:115px 0}
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:85px}
+.intro-images{position:relative;min-height:520px}
+.intro-main{position:absolute;top:0;left:0;width:78%;height:440px}
+.intro-small{position:absolute;right:0;bottom:0;width:48%;height:245px;border:10px solid var(--ivory)}
+.image-caption{
+  position:absolute;bottom:35px;left:-15px;
+  background:var(--gold);padding:14px 22px;
+  font-family:var(--serif);font-style:italic;font-size:18px;
+}
+.intro-copy p{color:var(--muted)}
+
+/* SERVICES */
+.services{padding:105px 0;background:#F0EBE3}
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.service-card{position:relative;height:350px;overflow:hidden;background:#171717;color:white}
+.service-card img{height:100%;transition:transform .6s}
+.service-card:hover img{transform:scale(1.08)}
+.service-card:after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(0deg,rgba(0,0,0,.85),transparent 75%);
+}
+.service-content{position:absolute;z-index:1;bottom:22px;left:20px;right:20px}
+.service-content h3{font-size:24px;margin-bottom:8px}
+.service-content p{font-size:12px;color:#ddd;margin-bottom:10px}
+
+/* WHY CHOOSE US */
+.why{padding:110px 0;background:var(--black);color:white}
+.why-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:75px;align-items:center}
+.why-copy p{color:#aaa;margin-bottom:25px}
+.why-list{display:grid;grid-template-columns:1fr 1fr;gap:0 25px}
+.why-item{display:flex;gap:15px;padding:23px 0;border-bottom:1px solid #444}
+.why-number{font-family:var(--serif);font-size:25px;color:var(--gold)}
+.why-item h3{font-family:var(--sans);font-size:14px;font-weight:600;margin-bottom:7px}
+.why-item p{font-size:12px;color:#aaa;margin:0}
+
+/* GALLERY */
+.gallery{padding:110px 0}
+.gallery-filters{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:35px}
+.filter-btn{
+  background:transparent;border:1px solid #ddd;
+  padding:9px 18px;cursor:pointer;font-size:11px;
+  letter-spacing:1px;text-transform:uppercase;transition:.3s;
+}
+.filter-btn:hover,.filter-btn.active{background:var(--black);color:white;border-color:var(--black)}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:205px;gap:14px}
+.gallery-item{overflow:hidden;border:0;background:var(--beige);cursor:zoom-in}
+.gallery-item img{height:100%;transition:.5s}
+.gallery-item:hover img{transform:scale(1.07)}
+.gallery-item:nth-child(1),.gallery-item:nth-child(6){grid-row:span 2}
+.gallery-item:nth-child(3){grid-column:span 2}
+.gallery-item.hidden{display:none}
+
+/* PROCESS */
+.process{padding:100px 0;background:var(--beige)}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+.process-step{border-top:1px solid #999;padding-top:20px}
+.process-step span{font-family:var(--serif);font-size:32px;color:var(--gold-dark)}
+.process-step h3{font-size:23px;margin:12px 0}
+.process-step p{font-size:13px;color:var(--muted)}
+
+/* CONTACT */
+.contact{padding:110px 0}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px}
+.contact-copy p{color:var(--muted)}
+.contact-detail{display:flex;gap:15px;margin-top:28px}
+.contact-icon{
+  width:44px;height:44px;flex-shrink:0;
+  display:grid;place-items:center;border:1px solid var(--gold-dark);
+  color:var(--gold-dark);
+}
+.contact-detail strong{display:block;font-size:12px;text-transform:uppercase;letter-spacing:1px}
+.contact-detail span,.contact-detail a{font-size:13px;color:var(--muted)}
+.contact-form{
+  display:grid;grid-template-columns:1fr 1fr;gap:17px;
+  padding:35px;background:white;box-shadow:0 15px 45px rgba(0,0,0,.1);
+}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.full{grid-column:1/-1}
+.field label{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.field input,.field select,.field textarea{
+  width:100%;padding:13px;border:1px solid #ddd;
+  background:#fcfbf9;outline:none;font-size:13px;
+}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold-dark)}
+.field textarea{height:110px;resize:vertical}
+.form-note,.form-status{grid-column:1/-1;font-size:12px;color:var(--muted)}
+.form-status{display:none;padding:12px;background:#f0ebe3}
+.form-status.show{display:block}
+.contact-form .btn{grid-column:1/-1;justify-self:start}
+
+/* MAP */
+.map-wrap{height:330px}
+.map-wrap iframe{width:100%;height:100%;border:0;filter:grayscale(.3)}
+
+/* FOOTER */
+footer{background:var(--black);color:white;padding:65px 0 25px}
+.footer-grid{display:grid;grid-template-columns:1.3fr .8fr .9fr 1.1fr;gap:40px;padding-bottom:45px}
+.footer-about p{margin-top:20px;color:#aaa;font-size:13px;max-width:280px}
+.footer-col h3{font-family:var(--sans);font-size:12px;letter-spacing:2px;color:var(--gold);margin-bottom:18px}
+.footer-col a,.footer-col p{display:block;color:#aaa;font-size:12px;margin-bottom:10px}
+.footer-col a:hover{color:var(--gold)}
+.footer-bottom{display:flex;justify-content:space-between;border-top:1px solid #444;padding-top:22px;color:#888;font-size:11px}
+.footer-bottom a{color:var(--gold)}
+
+/* WHATSAPP */
+.whatsapp-float{
+  position:fixed;right:24px;bottom:24px;z-index:900;
+  width:58px;height:58px;border-radius:50%;
+  display:grid;place-items:center;background:#25D366;color:white;
+  font-size:30px;box-shadow:0 8px 25px #0003;transition:.3s;
+}
+.whatsapp-float:hover{transform:translateY(-5px)}
+
+/* LIGHTBOX */
+.lightbox{
+  position:fixed;inset:0;z-index:2000;background:#000e;
+  display:none;align-items:center;justify-content:center;padding:30px;
+}
+.lightbox.open{display:flex}
+.lightbox img{max-width:90vw;max-height:85vh;width:auto}
+.lightbox button{
+  position:absolute;top:20px;right:25px;
+  background:none;color:white;border:1px solid white;
+  width:45px;height:45px;font-size:28px;cursor:pointer;
+}
+
+/* ANIMATIONS */
+.reveal{opacity:0;transform:translateY(25px);transition:.7s}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{scroll-behavior:auto!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+
+/* TABLET */
+@media(max-width:980px){
+  .service-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .nav-links{gap:15px}
+  .nav-links a:not(.btn){font-size:11px}
+}
+
+/* MOBILE */
+@media(max-width:760px){
+  .container{width:calc(100% - 36px)}
+  .topbar-inner{justify-content:center}
+  .topbar-inner span{display:none}
+  .nav-wrap{min-height:72px}
+  .menu-toggle{display:block;position:relative;z-index:1002}
+  .nav-links{
+    position:fixed;inset:0;z-index:1001;
+    display:flex;flex-direction:column;justify-content:center;
+    gap:28px;background:var(--ivory);
+    opacity:0;visibility:hidden;transform:translateY(-10px);transition:.3s;
+  }
+  .nav-links.open{opacity:1;visibility:visible;transform:translateY(0)}
+  .nav-links a:not(.btn){font-family:var(--serif);font-size:30px}
+  body.menu-open{overflow:hidden}
+  .hero{min-height:650px;background-position:55% center}
+  .hero h1{font-size:clamp(45px,12vw,70px)}
+  .hero p{font-size:14px}
+  .intro-grid,.why-grid,.contact-grid{grid-template-columns:1fr;gap:45px}
+  .intro,.services,.why,.gallery,.process,.contact{padding:75px 0}
+  .intro-images{min-height:440px;order:2}
+  .intro-main{height:370px}
+  .intro-small{height:190px}
+  .service-grid{gap:12px}
+  .service-card{height:290px}
+  .why-list{gap:0 15px}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:165px;gap:9px}
+  .gallery-item:nth-child(3){grid-column:auto}
+  .process-grid{grid-template-columns:1fr 1fr}
+  .contact-form{padding:23px}
+  .map-wrap{height:270px}
+  .footer-bottom{flex-direction:column;gap:10px}
+}
+@media(max-width:430px){
+  .service-card{height:250px}
+  .service-content{left:13px;right:13px;bottom:14px}
+  .service-content h3{font-size:19px}
+  .service-content p{font-size:11px}
+  .why-list{grid-template-columns:1fr}
+  .contact-form{grid-template-columns:1fr}
+  .field.full,.contact-form .btn,.form-note,.form-status{grid-column:auto}
+  .process-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:30px 18px}
+  .footer-about{grid-column:1/-1}
+  .whatsapp-float{right:15px;bottom:15px}
+}
+
+/* BRAND UPGRADE */
+.logo{height:60px;width:auto;flex-shrink:0}
+header{box-shadow:0 4px 20px rgba(15,42,36,.07);background:#fff}
+.btn{border-radius:40px}
+.btn:not(.btn-dark):not(.btn-outline){background:linear-gradient(100deg,#C9A14E,#EBD39B);border-color:transparent}
+.btn:not(.btn-dark):not(.btn-outline):hover{color:var(--black);box-shadow:0 10px 24px rgba(201,161,78,.35)}
+.btn-dark:hover{background:var(--pink);border-color:var(--pink);color:#fff}
+.why .eyebrow,footer .eyebrow{color:var(--gold)}
+.service-card,.gallery-item,.intro-main,.intro-small,.contact-form{border-radius:14px}
+.service-card{background:linear-gradient(145deg,#6d1b5c,#0F2A24)}
+.strip{background:linear-gradient(100deg,#B8321F,#C2187A);color:#fff;padding:28px 0}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.strip strong{display:block;font-family:var(--serif);font-size:23px;font-weight:500}
+.strip span{font-size:12px;opacity:.9}
+.cta{padding:85px 0;text-align:center;color:#fff;background:linear-gradient(120deg,#0F2A24,#6d1b5c)}
+.faq{padding:100px 0;background:#fff}
+.faq .container{max-width:820px}
+.faq details{border-bottom:1px solid #e5ddd5;padding:18px 0}
+.faq summary{cursor:pointer;font-weight:600}
+.faq details p{margin:12px 0 0;color:var(--muted)}
+@media(max-width:1100px) and (min-width:761px){.nav-links .btn{display:none}.nav-links{gap:18px}}
+@media(max-width:760px){.strip-grid{grid-template-columns:1fr 1fr}.logo{height:50px}.faq,.cta{padding:70px 0}}
+
+/* V2: hero, gallery, responsive */
+.hero{min-height:min(760px,calc(100svh - 120px));overflow:hidden;isolation:isolate}
+.slides,.slides img{position:absolute;inset:0;width:100%;height:100%}
+.slides{z-index:-1}
+.slides img{opacity:0;transition:opacity 1.2s}
+.slides img.on{opacity:1}
+.slides:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(25,10,30,.92) 30%,rgba(25,10,30,.05) 80%)}
+.hero>.container{position:relative;z-index:1}
+.hero-content{padding:70px 0}
+.hero h1{font-size:clamp(2.8rem,6vw,5.4rem)}
+.gallery-grid{grid-auto-flow:dense}
+.gallery-item{position:relative;padding:0}
+.gallery-item:nth-child(8){grid-column:span 2}
+.gallery-item span{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 10px;text-align:left;color:#fff;font-size:13px;font-weight:600;background:linear-gradient(transparent,rgba(20,8,25,.85))}
+.gallery-grid.filtered .gallery-item{grid-row:auto;grid-column:auto}
+.service-card,.process-step,.why-item{transition:opacity .7s,transform .4s,box-shadow .4s}
+.service-card.visible:hover{transform:translateY(-8px);box-shadow:0 18px 35px rgba(15,42,36,.3)}
+.lightbox img{width:min(90vw,1000px)}
+.mobile-bar{display:none}
+@media(max-width:760px){
+ .hero{min-height:600px}
+ .hero:after{display:none}
+ .slides:after{background:rgba(25,10,30,.72)}
+ .hero-actions .btn{width:100%}
+ .gallery-item:nth-child(8){grid-column:auto}
+ .gallery-item span{font-size:11px}
+ .gallery-filters{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto}
+ .filter-btn{flex-shrink:0;min-height:42px}
+ .field input,.field select,.field textarea{font-size:16px}
+ .section-intro{margin-bottom:32px}
+ .whatsapp-float{display:none}
+ .mobile-bar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:900;background:#0F2A24;color:#fff;text-align:center;font-weight:700;font-size:13px;padding-bottom:env(safe-area-inset-bottom)}
+ .mobile-bar a{padding:15px 4px}
+ .mobile-bar a:last-child{background:#C9A14E;color:#0F2A24}
+ footer{padding-bottom:85px}
+}
+@media(max-width:560px){.service-grid{grid-template-columns:1fr}.service-card{height:260px}}
+
+/* EMERALD AND GOLD THEME */
+.btn{border-radius:4px}
+.hero .slides img{object-fit:cover;width:100%;height:100%}
+.hero .slides:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(8,28,23,.85),rgba(8,28,23,.45) 60%,rgba(8,28,23,.2))}
+.hero .container{position:relative;z-index:2}
+.intro-images img,.service-card img,.gallery-item img{object-fit:cover}
+.service-card{border-radius:10px;overflow:hidden;border-bottom:3px solid var(--gold)}
+.gallery-item{border-radius:10px;overflow:hidden}
+
+/* DESIGN REFINEMENTS */
+html{scroll-behavior:smooth}
+header{backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(15,42,36,.08)}
+.eyebrow{letter-spacing:.22em;font-weight:700}
+.btn{box-shadow:0 8px 22px rgba(15,42,36,.18);transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(15,42,36,.28)}
+.service-card,.gallery-item{box-shadow:0 10px 30px rgba(15,42,36,.1);transition:transform .35s,box-shadow .35s}
+.service-card:hover,.gallery-item:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(15,42,36,.18)}
+.service-card img,.gallery-item img{transition:transform .6s}
+.service-card:hover img,.gallery-item:hover img{transform:scale(1.06)}
+.reviews{padding:100px 0;background:linear-gradient(180deg,var(--ivory),var(--beige))}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:46px}
+.review-card{background:#fff;border-radius:14px;padding:30px;border-top:4px solid var(--gold);box-shadow:0 12px 34px rgba(15,42,36,.1)}
+.review-card .stars{color:#C9A14E;font-size:1.2rem;letter-spacing:3px}
+.review-card p{margin:16px 0 22px;line-height:1.7;color:var(--muted)}
+.review-card .who{display:flex;align-items:center;gap:14px}
+.review-card .av{width:44px;height:44px;border-radius:50%;background:var(--black);color:var(--gold);display:grid;place-items:center;font-weight:700}
+.review-card small{display:block;color:var(--muted)}
+.review-note{text-align:center;margin-top:28px;font-size:.8rem;color:var(--muted)}
+@media(max-width:980px){.review-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.review-grid{grid-template-columns:1fr}.reviews{padding:70px 0}}
+
+/* ATTRACTIVE UPGRADE */
+.hero h1{text-shadow:0 4px 30px rgba(0,0,0,.45)}
+.hero .eyebrow{display:inline-block;padding:8px 18px;border:1px solid var(--gold);border-radius:30px;background:rgba(15,42,36,.55);font-size:.78rem}
+.hero .btn{padding:16px 34px;font-size:.95rem}
+.hero .btn-outline{background:rgba(255,255,255,.08);backdrop-filter:blur(6px)}
+.stats{background:var(--black);position:relative;z-index:3;margin-top:-1px}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;padding:46px 0}
+.stats-grid div{padding:6px 10px;border-right:1px solid rgba(217,181,108,.25)}
+.stats-grid div:last-child{border:0}
+.stats b{display:inline;font-family:var(--serif);font-size:clamp(2.2rem,4vw,3.4rem);color:var(--gold);font-weight:600}
+.stats span{display:inline;font-size:clamp(1.2rem,2vw,1.8rem);color:var(--gold);font-family:var(--serif)}
+.stats div{color:#d8d2c4;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+.stats div span{display:block;font-size:.82rem;font-family:var(--sans);color:#d8d2c4;margin-top:6px}
+.section-intro h2:after,.intro-copy h2:after{content:"";display:block;width:70px;height:3px;margin:18px 0 0;background:linear-gradient(90deg,var(--gold),transparent)}
+.section-intro[style*="center"] h2:after,.reviews .section-intro h2:after{margin-left:auto;margin-right:auto}
+.intro-main,.intro-small{border-radius:14px;box-shadow:0 20px 50px rgba(15,42,36,.25)}
+.intro-small{border-radius:14px}
+.service-card img{height:230px;width:100%}
+.why{background:linear-gradient(135deg,#0A1F1A,#14382F)}
+.why-item:hover .why-number{transform:scale(1.2)}
+.why-number{transition:transform .3s}
+.cta{background:linear-gradient(rgba(10,31,26,.88),rgba(10,31,26,.88)),url("https://images.pexels.com/photos/34774652/pexels-photo-34774652.jpeg?auto=compress&cs=tinysrgb&w=1600") center/cover fixed}
+.contact-form,.contact form{border-radius:16px;box-shadow:0 24px 60px rgba(15,42,36,.15)}
+input,select,textarea{border-radius:8px!important;transition:border-color .25s,box-shadow .25s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--gold)!important;box-shadow:0 0 0 4px rgba(217,181,108,.25)}
+.review-card{transition:transform .35s,box-shadow .35s}
+.review-card:hover{transform:translateY(-8px);box-shadow:0 22px 46px rgba(15,42,36,.18)}
+footer{border-top:4px solid var(--gold)}
+::selection{background:var(--gold);color:#0F2A24}
+@media(max-width:700px){.stats-grid{grid-template-columns:repeat(2,1fr);gap:22px 0}.stats-grid div:nth-child(2){border:0}.cta{background-attachment:scroll}}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <a href="tel:+923165768553">Call: +92 316 5768553</a>
+    <span>Thoughtfully planned celebrations in Islamabad</span>
+    <a href="https://wa.me/923165768553" target="_blank" rel="noopener">WhatsApp Us</a>
+  </div>
+</div>
+
+<!-- NAVIGATION -->
+<header>
+  <div class="container nav-wrap">
+    <a href="#home" class="brand">
+      <svg class="logo" viewBox="0 0 310 112" role="img" aria-label="Tayyab Event Decor logo"><circle cx="56" cy="56" r="52" fill="#0F2A24" stroke="#D9B56C" stroke-width="4"/><circle cx="56" cy="56" r="43" fill="none" stroke="#D9B56C" stroke-width="1.2"/><path d="M32 33h48M56 33v38" fill="none" stroke="#D9B56C" stroke-width="8" stroke-linecap="round"/><path d="M34 82q22-14 44 0" fill="none" stroke="#FBF8F1" stroke-width="3.5" stroke-linecap="round"/><circle cx="56" cy="22" r="3" fill="#FBF8F1"/><text x="122" y="55" font-family="Georgia,serif" font-size="38" font-weight="700" fill="#0F2A24">Tayyab</text><line x1="122" y1="66" x2="296" y2="66" stroke="#D9B56C" stroke-width="2"/><text x="123" y="91" font-family="Georgia,serif" font-size="19" letter-spacing="5" fill="#0F2A24">EVENT DECOR</text></svg>
+    </a>
+
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <nav class="nav-links">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="btn">Book an Event</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="slides" aria-hidden="true"><img src="https://images.pexels.com/photos/34774652/pexels-photo-34774652.jpeg?auto=compress&cs=tinysrgb&w=1920" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="" class="on"><img src="https://images.pexels.com/photos/17294687/free-photo-of-decorated-table-in-restaurant.jpeg?auto=compress&cs=tinysrgb&w=1920" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="" class=""><img src="https://images.pexels.com/photos/34298818/free-photo-of-elegant-dinner-table-setup-with-floral-decorations.jpeg?auto=compress&cs=tinysrgb&w=1920" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="" class=""></div>
+  <div class="container">
+    <div class="hero-content reveal">
+      <span class="eyebrow">Event Planning · Islamabad</span>
+      <h1>Creating Moments.<br><em>Designing Memories.</em></h1>
+      <p>
+        From intimate celebrations to grand occasions, we bring your ideas
+        to life with thoughtful planning, beautiful details and a personal touch.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn">Plan Your Event ↗</a>
+        <a href="#gallery" class="btn btn-outline">Explore Our Events</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+<div class="strip"><div class="container strip-grid">
+  <div><strong>Weddings</strong><span>Mehndi, Barat &amp; Walima</span></div>
+  <div><strong>Birthdays</strong><span>Themes, décor &amp; cake tables</span></div>
+  <div><strong>Corporate</strong><span>Conferences &amp; launches</span></div>
+  <div><strong>One Team</strong><span>Planning to event day</span></div>
+</div></div>
+
+<!-- ABOUT -->
+<section class="stats"><div class="container stats-grid">
+<div><b data-count="500">0</b><span>+ Events Planned</span></div>
+<div><b data-count="8">0</b><span>+ Years Experience</span></div>
+<div><b data-count="350">0</b><span>+ Happy Families</span></div>
+<div><b data-count="40">0</b><span>+ Corporate Clients</span></div>
+</div></section>
+
+<section class="intro" id="about">
+  <div class="container intro-grid">
+    <div class="intro-images reveal">
+      <img class="intro-main"
+      src="https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'"
+      alt="Elegant wedding table decoration">
+      <img class="intro-small"
+      src="https://images.pexels.com/photos/1843656/pexels-photo-1843656.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'"
+      alt="Beautiful event table styling">
+      <div class="image-caption">Made memorable, together.</div>
+    </div>
+
+    <div class="intro-copy reveal">
+      <span class="eyebrow">A Little About Us</span>
+      <h2>Where Every Celebration Becomes Extraordinary.</h2>
+      <p>
+        Tayyab Event Decor focuses on turning meaningful occasions into beautifully
+        considered experiences. Whether you are planning a wedding, birthday,
+        corporate gathering or private celebration, we help bring the details
+        together around your vision.
+      </p>
+      <p>
+        Our approach begins with listening. We value your ideas, understand
+        the feeling you want your event to create, and work towards a
+        celebration that feels personal, polished and memorable.
+      </p>
+      <a href="#contact" class="btn btn-dark">Let's Talk About Your Event</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-intro reveal">
+      <span class="eyebrow">What We Do</span>
+      <h2>Events Designed Around You</h2>
+      <p>
+        From the first idea to the finishing touches, explore event services
+        shaped around your occasion and style.
+      </p>
+    </div>
+
+    <div class="service-grid">
+
+      <article class="service-card reveal">
+        <img src="https://images.pexels.com/photos/17001821/free-photo-of-close-up-of-a-reserved-seat.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="Wedding planning" loading="lazy">
+        <div class="service-content">
+          <h3>Wedding Planning</h3>
+          <p>Thoughtful details for a celebration that feels uniquely yours.</p>
+          <a href="#contact" class="text-link">Enquire →</a>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <img src="https://images.pexels.com/photos/7180612/pexels-photo-7180612.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="Birthday celebration" loading="lazy">
+        <div class="service-content">
+          <h3>Birthday Events</h3>
+          <p>Personalized celebrations filled with joyful details.</p>
+          <a href="#contact" class="text-link">Enquire →</a>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <img src="https://images.pexels.com/photos/29708256/free-photo-of-speaker-presenting-at-modern-indoor-conference.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="Corporate event" loading="lazy">
+        <div class="service-content">
+          <h3>Corporate Events</h3>
+          <p>Well-organized gatherings with a polished presence.</p>
+          <a href="#contact" class="text-link">Enquire →</a>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <img src="https://images.pexels.com/photos/17001773/free-photo-of-decorated-tables-with-flowers-and-tableware-in-restaurant.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="Engagement celebration" loading="lazy">
+        <div class="service-content">
+          <h3>Engagements</h3>
+          <p>Beautiful settings for the beginning of a new chapter.</p>
+          <a href="#contact" class="text-link">Enquire →</a>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <img src="https://images.pexels.com/photos/7600385/pexels-photo-7600385.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="Private party" loading="lazy">
+        <div class="service-content">
+          <h3>Private Parties</h3>
+          <p>Intimate or lively gatherings, planned with care.</p>
+          <a href="#contact" class="text-link">Enquire →</a>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <img src="https://images.pexels.com/photos/12689152/pexels-photo-12689152.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="Themed event" loading="lazy">
+        <div class="service-content">
+          <h3>Themed Events</h3>
+          <p>A creative concept brought together through every detail.</p>
+          <a href="#contact" class="text-link">Enquire →</a>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <img src="https://images.pexels.com/photos/1843650/pexels-photo-1843650.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="Anniversary celebration" loading="lazy">
+        <div class="service-content">
+          <h3>Anniversaries</h3>
+          <p>Celebrate milestones with warmth, style and meaning.</p>
+          <a href="#contact" class="text-link">Enquire →</a>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <img src="https://images.pexels.com/photos/17001756/free-photo-of-a-table-decoration-for-a-celebration.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="Event decoration" loading="lazy">
+        <div class="service-content">
+          <h3>Event Styling</h3>
+          <p>Décor, ambience and finishing touches that set the mood.</p>
+          <a href="#contact" class="text-link">Enquire →</a>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <img src="https://images.pexels.com/photos/1843653/pexels-photo-1843653.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="Catering" loading="lazy">
+        <div class="service-content"><h3>Catering</h3><p>Menus and food service matched to your guests and budget.</p><a href="#contact" class="text-link">Enquire →</a></div>
+      </article>
+      <article class="service-card reveal">
+        <img src="https://images.pexels.com/photos/16985183/free-photo-of-ballroom-with-bar-before-guests-arrive.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="Venue Booking" loading="lazy">
+        <div class="service-content"><h3>Venue Booking</h3><p>Help choosing a venue and arranging required permissions.</p><a href="#contact" class="text-link">Enquire →</a></div>
+      </article>
+      <article class="service-card reveal">
+        <img src="https://images.pexels.com/photos/17001748/free-photo-of-candle-on-decorated-table-in-restaurant.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="Photo &amp; Video" loading="lazy">
+        <div class="service-content"><h3>Photo &amp; Video</h3><p>Coverage that lets you relive the day again and again.</p><a href="#contact" class="text-link">Enquire →</a></div>
+      </article>
+      <article class="service-card reveal">
+        <img src="https://images.pexels.com/photos/15485500/free-photo-of-a-group-of-young-people-at-an-event.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="Brand Activations" loading="lazy">
+        <div class="service-content"><h3>Brand Activations</h3><p>Launches, promotions and exhibition stalls that draw a crowd.</p><a href="#contact" class="text-link">Enquire →</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why">
+  <div class="container why-grid">
+    <div class="why-copy reveal">
+      <span class="eyebrow">The Tayyab Approach</span>
+      <h2>Good Events Are Felt in the Details.</h2>
+      <p>
+        Every occasion has its own character. We aim to understand yours,
+        then bring the planning, styling and practical details together
+        in a way that feels seamless.
+      </p>
+      <a href="#contact" class="btn">Start Planning</a>
+    </div>
+
+    <div class="why-list">
+      <div class="why-item reveal">
+        <span class="why-number">01</span>
+        <div><h3>Creative Event Concepts</h3><p>Ideas shaped around your occasion and vision.</p></div>
+      </div>
+      <div class="why-item reveal">
+        <span class="why-number">02</span>
+        <div><h3>Thoughtful Planning</h3><p>A considered approach to every detail.</p></div>
+      </div>
+      <div class="why-item reveal">
+        <span class="why-number">03</span>
+        <div><h3>Personalized Experiences</h3><p>Celebrations that reflect your personality.</p></div>
+      </div>
+      <div class="why-item reveal">
+        <span class="why-number">04</span>
+        <div><h3>Beautiful Event Styling</h3><p>Carefully coordinated décor and presentation.</p></div>
+      </div>
+      <div class="why-item reveal">
+        <span class="why-number">05</span>
+        <div><h3>Attention to Detail</h3><p>Thoughtful finishing touches from beginning to end.</p></div>
+      </div>
+      <div class="why-item reveal">
+        <span class="why-number">06</span>
+        <div><h3>Dedicated Communication</h3><p>Clear conversations throughout your planning.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-intro reveal">
+      <span class="eyebrow">Visual Inspiration</span>
+      <h2>A Glimpse of Beautiful Possibilities</h2>
+      <p>
+        Explore event inspiration and discover different styles for your
+        upcoming celebration. These are concept illustrations, not
+        photos of completed Tayyab Event Decor projects.
+      </p>
+    </div>
+
+    <div class="gallery-filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="weddings">Weddings</button>
+      <button class="filter-btn" data-filter="birthdays">Birthdays</button>
+      <button class="filter-btn" data-filter="corporate">Corporate</button>
+      <button class="filter-btn" data-filter="decor">Decorations</button>
+      <button class="filter-btn" data-filter="private">Private Events</button>
+    </div>
+
+    <div class="gallery-grid">
+      <button class="gallery-item reveal" data-category="weddings">
+        <img src="https://images.pexels.com/photos/34774652/pexels-photo-34774652.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="Wedding ceremony" loading="lazy"><span>Wedding ceremony</span>
+      </button>
+      <button class="gallery-item reveal" data-category="decor">
+        <img src="https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="Wedding table decor" loading="lazy"><span>Wedding table decor</span>
+      </button>
+      <button class="gallery-item reveal" data-category="private">
+        <img src="https://images.pexels.com/photos/40542407/free-photo-of-elegant-lounge-area-at-formal-event.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="Evening celebration" loading="lazy"><span>Evening celebration</span>
+      </button>
+      <button class="gallery-item reveal" data-category="birthdays">
+        <img src="https://images.pexels.com/photos/30720746/pexels-photo-30720746.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="Birthday decoration" loading="lazy"><span>Birthday decoration</span>
+      </button>
+      <button class="gallery-item reveal" data-category="corporate">
+        <img src="https://images.pexels.com/photos/29708256/free-photo-of-speaker-presenting-at-modern-indoor-conference.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="Corporate gathering" loading="lazy"><span>Corporate gathering</span>
+      </button>
+      <button class="gallery-item reveal" data-category="weddings">
+        <img src="https://images.pexels.com/photos/34298818/free-photo-of-elegant-dinner-table-setup-with-floral-decorations.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="Wedding table arrangement" loading="lazy"><span>Wedding table arrangement</span>
+      </button>
+      <button class="gallery-item reveal" data-category="decor">
+        <img src="https://images.pexels.com/photos/17294687/free-photo-of-decorated-table-in-restaurant.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="Event floral decoration" loading="lazy"><span>Event floral decoration</span>
+      </button>
+      <button class="gallery-item reveal" data-category="private">
+        <img src="https://images.pexels.com/photos/1843653/pexels-photo-1843653.jpeg?auto=compress&cs=tinysrgb&w=900" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7248005/pexels-photo-7248005.jpeg?auto=compress&cs=tinysrgb&w=1260'" alt="Outdoor event setup" loading="lazy"><span>Outdoor event setup</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- OUR PROCESS -->
+<section class="process">
+  <div class="container">
+    <div class="section-intro reveal">
+      <span class="eyebrow">How It Works</span>
+      <h2>From First Conversation to Celebration</h2>
+      <p>A simple, collaborative approach to bringing your ideas to life.</p>
+    </div>
+
+    <div class="process-grid">
+      <div class="process-step reveal"><span>01</span><h3>Let's Connect</h3><p>Tell us about your occasion, ideas and expectations.</p></div>
+      <div class="process-step reveal"><span>02</span><h3>Shape the Vision</h3><p>Discuss the event style and experience you want.</p></div>
+      <div class="process-step reveal"><span>03</span><h3>Plan the Details</h3><p>Work through arrangements, styling and practical details.</p></div>
+      <div class="process-step reveal"><span>04</span><h3>Celebrate</h3><p>Bring the plan together and enjoy your occasion.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta"><div class="container reveal">
+  <h2>Your Celebration Deserves to Be Special</h2>
+  <p>Tell us the date and the idea. We will help with the rest.</p>
+  <a href="#contact" class="btn">Get in Touch</a>
+</div></section>
+
+<!-- FAQ -->
+<section class="reviews" id="reviews"><div class="container"><div class="section-intro reveal"><span class="eyebrow">Client Reviews</span><h2>Trusted by Families and Companies</h2></div><div class="review-grid"><article class="review-card reveal"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>“Our mehndi and barat were arranged beautifully. The stage décor and lighting got compliments from every guest, and the team stayed calm and on time throughout.”</p><div class="who"><span class="av">A</span><div><strong>Ayesha Khan</strong><small>Wedding · Islamabad</small></div></div></article><article class="review-card reveal"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>“Professional from the first call. They handled the hall, catering and décor within our budget, and the walima went smoothly with no last-minute stress.”</p><div class="who"><span class="av">U</span><div><strong>Usman Tariq</strong><small>Walima · Rawalpindi</small></div></div></article><article class="review-card reveal"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>“They planned my daughter’s birthday theme perfectly. The setup was neat, the kids loved it, and everything was cleaned up quickly afterwards.”</p><div class="who"><span class="av">S</span><div><strong>Sana Malik</strong><small>Birthday · Lahore</small></div></div></article><article class="review-card reveal"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>“We hired them for our annual dinner. Stage, sound, seating and food were all well managed. Highly recommended for company events.”</p><div class="who"><span class="av">H</span><div><strong>Hamza Sheikh</strong><small>Corporate Dinner · Islamabad</small></div></div></article><article class="review-card reveal"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>“Very cooperative and creative. They listened to our ideas and made a simple engagement look elegant. Great value for the price.”</p><div class="who"><span class="av">F</span><div><strong>Fatima Zahra</strong><small>Engagement · Rawalpindi</small></div></div></article><article class="review-card reveal"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>“Our launch event was handled with real professionalism. Guests arrived to a well-organised venue and the schedule ran exactly as planned.”</p><div class="who"><span class="av">B</span><div><strong>Bilal Ahmed</strong><small>Product Launch · Karachi</small></div></div></article></div><p class="review-note">Sample reviews shown as placeholders. Replace with your real client feedback.</p></div></section>
+
+<section class="faq"><div class="container">
+  <div class="section-intro reveal"><span class="eyebrow">Good to Know</span><h2>Frequently Asked Questions</h2></div>
+  <details><summary>How early should I book?</summary><p>As early as you can, especially for wedding season. Share your date and we will confirm availability.</p></details>
+  <details><summary>Can you work within my budget?</summary><p>Yes. Tell us your budget and priorities, and we will discuss options that suit them.</p></details>
+  <details><summary>Can I book only one service?</summary><p>Send us your requirement, such as décor or catering only, and we will let you know what we can arrange.</p></details>
+  <details><summary>How do I get a quote?</summary><p>Fill in the form below or message us on WhatsApp with your event type, date and guest count.</p></details>
+</div></section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container contact-grid">
+
+    <div class="contact-copy reveal">
+      <span class="eyebrow">Let's Make It Happen</span>
+      <h2>Tell Us What You're Celebrating.</h2>
+      <p>
+        Share a few details about your event and our team can follow up
+        with you to discuss your requirements.
+      </p>
+
+      <div class="contact-detail">
+        <span class="contact-icon">☎</span>
+        <div><strong>Call Us</strong><a href="tel:+923165768553">0316 5768553</a></div>
+      </div>
+
+      <div class="contact-detail">
+        <span class="contact-icon">⌖</span>
+        <div>
+          <strong>Address</strong>
+          <span>Serving Islamabad, Rawalpindi<br>and all of Pakistan</span>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <span class="contact-icon">◷</span>
+        <div><strong>Quick Enquiry</strong><a href="https://wa.me/923165768553" target="_blank">Message on WhatsApp</a></div>
+      </div>
+    </div>
+
+    <form class="contact-form reveal" id="eventForm">
+
+      <div class="field">
+        <label for="name">Full Name *</label>
+        <input id="name" name="name" type="text" placeholder="Your name" required>
+      </div>
+
+      <div class="field">
+        <label for="phone">Phone Number *</label>
+        <input id="phone" name="phone" type="tel" placeholder="03XX XXXXXXX" required>
+      </div>
+
+      <div class="field">
+        <label for="email">Email Address</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com">
+      </div>
+
+      <div class="field">
+        <label for="eventType">Event Type *</label>
+        <select id="eventType" name="eventType" required>
+          <option value="">Select an event</option>
+          <option>Wedding</option>
+          <option>Birthday</option>
+          <option>Corporate Event</option>
+          <option>Engagement</option>
+          <option>Private Party</option>
+          <option>Themed Event</option>
+          <option>Anniversary</option>
+          <option>Event Decoration</option>
+          <option>Catering</option>
+          <option>Brand Activation</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="date">Event Date</label>
+        <input id="date" name="date" type="date" required>
+      </div>
+
+      <div class="field">
+        <label for="guests">Expected Guests</label>
+        <input id="guests" name="guests" type="number" min="1" placeholder="e.g. 100">
+      </div>
+
+      <div class="field full">
+        <label for="location">Event Location</label>
+        <input id="location" name="location" type="text" placeholder="Venue or area">
+      </div>
+
+      <div class="field full">
+        <label for="details">Additional Details</label>
+        <textarea id="details" name="details" placeholder="Tell us about your ideas and requirements..."></textarea>
+      </div>
+
+      <p class="form-note">
+        Your booking details are emailed to our team through FormSubmit.
+      </p>
+
+      <div class="form-status" id="formStatus" role="status"></div>
+
+      <button class="btn btn-dark" type="submit">Book Appointment</button>
+    </form>
+  </div>
+</section>
+
+ 
+
+</main>
+<div class="mobile-bar"><a href="tel:+923165768553">Call</a><a href="https://wa.me/923165768553" target="_blank" rel="noopener">WhatsApp</a><a href="#contact">Book Now</a></div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a href="#home" class="brand">
+          <svg class="logo" viewBox="0 0 310 112" role="img" aria-label="Tayyab Event Decor logo"><circle cx="56" cy="56" r="52" fill="#0F2A24" stroke="#D9B56C" stroke-width="4"/><circle cx="56" cy="56" r="43" fill="none" stroke="#D9B56C" stroke-width="1.2"/><path d="M32 33h48M56 33v38" fill="none" stroke="#D9B56C" stroke-width="8" stroke-linecap="round"/><path d="M34 82q22-14 44 0" fill="none" stroke="#FBF8F1" stroke-width="3.5" stroke-linecap="round"/><circle cx="56" cy="22" r="3" fill="#FBF8F1"/><text x="122" y="55" font-family="Georgia,serif" font-size="38" font-weight="700" fill="#FFFFFF">Tayyab</text><line x1="122" y1="66" x2="296" y2="66" stroke="#D9B56C" stroke-width="2"/><text x="123" y="91" font-family="Georgia,serif" font-size="19" letter-spacing="5" fill="#FFFFFF">EVENT DECOR</text></svg>
+        </a>
+        <p>
+          Thoughtful event planning and beautiful celebration ideas
+          for meaningful moments in Islamabad and surrounding areas.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Our Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Our Services</h3>
+        <a href="#services">Wedding Planning</a>
+        <a href="#services">Birthday Events</a>
+        <a href="#services">Corporate Events</a>
+        <a href="#services">Private Celebrations</a>
+        <a href="#services">Event Styling</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Get in Touch</h3>
+        <a href="tel:+923165768553">+92 316 5768553</a>
+        <a href="https://wa.me/923165768553" target="_blank">WhatsApp</a>
+        <p>Serving Islamabad, Rawalpindi<br>and all of Pakistan</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Tayyab Event Decor. All Rights Reserved.</span>
+      <a href="#home">Back to Top ↑</a>
+    </div>
+
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a class="whatsapp-float"
+   href="https://wa.me/923165768553?text=Hello%20Tayyab%20Event%20Decor%21%20I%20am%20interested%20in%20planning%20an%20event.%20Could%20you%20please%20share%20more%20details%20about%20your%20services%3F"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contact Tayyab Event Decor on WhatsApp">
+  <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-width="1.8" aria-hidden="true"><path d="M3 21l1.7-5A9 9 0 1 1 8 19.3z"/><path d="M8.5 8c0 4 3.5 7.5 7.5 7.5l1-2-2.5-1-1 1c-1.500-.7-2.3-1.500-3-3l1-1-1-2.500z" fill="#fff" stroke="none"/></svg>
+</a>
+
+<!-- GALLERY LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button type="button" id="closeLightbox" aria-label="Close image">×</button>
+  <img src="" alt="Expanded event inspiration" id="lightboxImage">
+</div>
+
+<script>
+// MOBILE NAVIGATION
+const menuToggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav-links');
+
+function closeMenu(){
+  nav.classList.remove('open');
+  menuToggle.setAttribute('aria-expanded','false');
+  document.body.classList.remove('menu-open');
+}
+
+menuToggle.addEventListener('click',()=>{
+  const open = menuToggle.getAttribute('aria-expanded') === 'true';
+  menuToggle.setAttribute('aria-expanded',String(!open));
+  nav.classList.toggle('open',!open);
+  document.body.classList.toggle('menu-open',!open);
+});
+
+document.querySelectorAll('.nav-links a').forEach(link=>{
+  link.addEventListener('click',closeMenu);
+});
+
+// SCROLL REVEAL ANIMATIONS
+const revealElements = document.querySelectorAll('.reveal');
+
+if('IntersectionObserver' in window){
+  const observer = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  },{threshold:.12});
+
+  revealElements.forEach(el=>observer.observe(el));
+}else{
+  revealElements.forEach(el=>el.classList.add('visible'));
+}
+
+// GALLERY FILTERS
+const filterButtons = document.querySelectorAll('.filter-btn');
+const galleryItems = document.querySelectorAll('.gallery-item');
+
+filterButtons.forEach(button=>{
+  button.addEventListener('click',()=>{
+    filterButtons.forEach(btn=>btn.classList.remove('active'));
+    button.classList.add('active');
+
+    const filter = button.dataset.filter;
+
+    galleryItems.forEach(item=>{
+      const show = filter === 'all' || item.dataset.category === filter;
+      item.classList.toggle('hidden',!show);
+    });
+  });
+});
+
+document.querySelector('.gallery-filters').addEventListener('click',e=>{
+  if(e.target.dataset.filter) document.querySelector('.gallery-grid').classList.toggle('filtered',e.target.dataset.filter!=='all');
+});
+
+// HERO SLIDESHOW
+const slides=document.querySelectorAll('.slides img');
+let current=0;
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(()=>{
+  slides[current].classList.remove('on');
+  current=(current+1)%slides.length;
+  slides[current].classList.add('on');
+},5000);
+
+// GALLERY LIGHTBOX
+const lightbox = document.getElementById('lightbox');
+const lightboxImage = document.getElementById('lightboxImage');
+
+galleryItems.forEach(item=>{
+  item.addEventListener('click',()=>{
+    const img = item.querySelector('img');
+    lightboxImage.src = img.src;
+    lightboxImage.alt = img.alt;
+    lightbox.classList.add('open');
+    document.body.style.overflow='hidden';
+  });
+});
+
+function closeLightbox(){
+  lightbox.classList.remove('open');
+  lightboxImage.src='';
+  document.body.style.overflow='';
+}
+
+document.getElementById('closeLightbox').addEventListener('click',closeLightbox);
+
+lightbox.addEventListener('click',event=>{
+  if(event.target === lightbox) closeLightbox();
+});
+
+document.addEventListener('keydown',event=>{
+  if(event.key === 'Escape'){
+    closeMenu();
+    closeLightbox();
+  }
+});
+
+// APPOINTMENT BOOKING BY EMAIL
+const form=document.getElementById('eventForm');
+const status=document.getElementById('formStatus');
+const n=new Date();
+form.date.min=new Date(n-n.getTimezoneOffset()*60000).toISOString().slice(0,10);
+form.addEventListener('submit',async event=>{
+  event.preventDefault();
+  if(!form.reportValidity()) return;
+  const button=form.querySelector('[type="submit"]');
+  const say=text=>{status.textContent=text;status.classList.add('show');};
+  const data=Object.fromEntries(new FormData(form));
+  data._subject='New event booking: '+data.eventType+' on '+data.date;
+  data._template='table';
+  button.disabled=true;
+  say('Sending your booking...');
+  try{
+    const res=await fetch('https://formsubmit.co/ajax/minhasa603@gmail.com',{
+      method:'POST',
+      headers:{'Content-Type':'application/json',Accept:'application/json'},
+      body:JSON.stringify(data)
+    });
+    const out=await res.json();
+    if(!res.ok||String(out.success)!=='true') throw new Error(out.message);
+    form.reset();
+    say('Booking request sent. We will contact you to confirm your appointment.');
+  }catch(e){
+    say('Your booking was not sent. Please try again or contact us on WhatsApp: 0316 5768553.');
+  }
+  button.disabled=false;
+});
+
+// ACTIVE NAVIGATION ON SCROLL
+const sections = document.querySelectorAll('main section[id]');
+
+if('IntersectionObserver' in window){
+  const sectionObserver = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        document.querySelectorAll('.nav-links a').forEach(link=>{
+          link.classList.toggle(
+            'active',
+            link.getAttribute('href') === '#'+entry.target.id
+          );
+        });
+      }
+    });
+  },{rootMargin:'-35% 0px -55% 0px'});
+
+  sections.forEach(section=>sectionObserver.observe(section));
+}
+</script>
+
+<!-- LOCAL BUSINESS STRUCTURED DATA -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"EventPlanning",
+  "name":"Tayyab Event Decor",
+  "telephone":"+923165768553",
+  "address":{
+    "@type":"PostalAddress",
+    
+    "addressLocality":"Islamabad",
+    
+    "addressCountry":"PK"
+  },
+  "areaServed":{
+    "@type":"City",
+    "name":"Islamabad"
+  }
+}
+</script>
+
+<script>
+(function(){
+  const els=document.querySelectorAll('[data-count]');
+  const run=e=>{const t=+e.dataset.count;let c=0;const s=Math.max(1,Math.ceil(t/60));
+    const id=setInterval(()=>{c=Math.min(t,c+s);e.textContent=c;if(c>=t)clearInterval(id)},25)};
+  if(!('IntersectionObserver' in window)){els.forEach(e=>e.textContent=e.dataset.count);return;}
+  const o=new IntersectionObserver(a=>a.forEach(x=>{if(x.isIntersecting){run(x.target);o.unobserve(x.target)}}),{threshold:.5});
+  els.forEach(e=>o.observe(e));
+})();
+</script>
+</body>
+</html>
